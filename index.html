@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Libary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="img-div">
+        <img src="images.png" alt="" />
+        <p>TOPL</p>
+      </div>
+      <div class="left-header">
+        <h1>Welcome To The Odin Project Libary</h1>
+        <p>Click the button below to add a book</p>
+        <button class="dialog-btn" command="show-modal" commandfor="my-dialog">
+          Add Book
+        </button>
+      </div>
+
+      <dialog id="my-dialog">
+        <form action="#">
+          <h3>Fill out the form then click add</h3>
+          <div>
+            <label for="title">title </label>
+            <input type="text" name="title " id="title" required />
+          </div>
+          <div>
+            <label for="author">author </label>
+            <input type="text" name="author " id="author" required />
+          </div>
+          <div>
+            <label for="pages">pages </label>
+            <input type="number" name="pages " id="pages" required />
+          </div>
+          <div class="buttons">
+            <button class="submit-btn" type="submit">Add Book</button>
+            <button type="button" commandfor="my-dialog" command="Close">
+              click to close
+            </button>
+          </div>
+        </form>
+      </dialog>
+    </header>
+    <div class="display"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
